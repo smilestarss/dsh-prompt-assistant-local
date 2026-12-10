@@ -75,3 +75,7 @@ dsh plugin --profile desktop remove dsh-prompt-assistant-local
 - `client.js` 提供 DSH 原生输入框插槽、预览、设置和键盘操作。
 - `local-state.js` 管理本地设置与选择性反馈统计。 `diag.js` 保存诊断元数据。
 - `tests/*.test.js` 校验逻辑和协议。 `tests/live.mjs` 在专用配置档启动真实 DSH Web 宿主和浏览器，保存实际结果与截图。运行之前请通过 DSH_INSTALL 指定自己的 DSH 安装目录，并通过 DSH_PA_TEST_PROFILE 选择专用验收配置档。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。

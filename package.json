@@ -2,6 +2,7 @@
   "name": "dsh-prompt-assistant-local",
   "version": "0.3.0",
   "description": "Context-aware prompt rewriting and next-turn ghost suggestions for DeepSeek Harness",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": {".": "./index.js", "./client": "./client.js"},
