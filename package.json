@@ -1,0 +1,12 @@
+{
+  "name": "dsh-prompt-assistant-local",
+  "version": "0.3.0",
+  "description": "Context-aware prompt rewriting and next-turn ghost suggestions for DeepSeek Harness",
+  "private": true,
+  "type": "module",
+  "exports": {".": "./index.js", "./client": "./client.js"},
+  "files": ["index.js", "core.js", "diag.js", "local-state.js", "client.js", "cordis.patch.yml", "README.md"],
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}, "client": {"platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"]}},
+  "engines": {"node": ">=22"},
+  "scripts": {"check": "node --check index.js && node --check core.js && node --check client.js", "test": "node --test tests/*.test.js"}
+}

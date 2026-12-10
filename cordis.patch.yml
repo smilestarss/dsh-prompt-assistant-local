@@ -1,0 +1,21 @@
+- insert:
+    - id: dsh-prompt-assistant-local
+      name: dsh-prompt-assistant-local
+      config:
+        autoSuggest: true
+        enhanceEnabled: true
+        inlineSuggest: true
+        learnPreferences: false
+        diagnostics: false
+        historyChars: 12000
+        historyTokens: 5000
+        maxDraftChars: 6000
+        enhanceTokens: 6000
+        suggestTokens: 512
+        timeoutMs: 45000
+        enhanceProvider: ''
+        enhanceModel: ''
+        enhanceReasoning: inherit
+        suggestProvider: ''
+        suggestModel: ''
+        suggestReasoning: 'off'
